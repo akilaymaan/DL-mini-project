@@ -1,0 +1,6 @@
+torch
+torchvision
+pytest
+Pillow
+Flask
+Werkzeug
